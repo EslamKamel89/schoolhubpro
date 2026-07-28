@@ -1,16 +1,52 @@
-# schoolhubpro
+# eschool
 
-A new Flutter project.
+//to run the application
+```shell
+flutter run
+```
 
-## Getting Started
+//To update iOS pods
+```shell
+cd ios
+pod init
+pod update
+pod install
+cd ..
+```
 
-This project is a starting point for a Flutter application.
+//To clean the pub cache
+```shell
+flutter clean
+flutter pub cache clean
+flutter pub get
+```
 
-A few resources to get you started if this is your first Flutter project:
+//To repair the pub cache
+```shell
+flutter clean
+flutter pub cache repair
+flutter pub get
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+//to generate android application
+```shell
+flutter build apk --split-per-abi
+open  build/app/outputs/flutter-apk/
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+// to solve most common iOS errors
+```shell
+flutter clean
+rm -Rf ios/Pods
+rm -Rf ios/.symlinks
+rm -Rf ios/Flutter/Flutter.framework
+rm -Rf Flutter/Flutter.podspec
+rm ios/podfile.lock
+cd ios 
+pod deintegrate
+sudo rm -rf ~/Library/Developer/Xcode/DerivedData
+flutter pub cache repair
+flutter pub get 
+pod install 
+pod update 
+```
