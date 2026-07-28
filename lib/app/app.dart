@@ -26,7 +26,7 @@ import 'package:eschool/data/repositories/resultRepository.dart';
 import 'package:eschool/data/repositories/settingsRepository.dart';
 import 'package:eschool/data/repositories/studentRepository.dart';
 import 'package:eschool/data/repositories/systemInfoRepository.dart';
-// import 'package:eschool/firebase_options.dart';
+import 'package:eschool/firebase_options.dart';
 import 'package:eschool/ui/screens/exam/onlineExam/cubits/examOnlineCubit.dart';
 import 'package:eschool/ui/screens/reports/cubits/assignmentReportCubit.dart';
 import 'package:eschool/ui/screens/reports/cubits/onlineExamReportCubit.dart';
@@ -36,6 +36,7 @@ import 'package:eschool/utils/appLanguages.dart';
 import 'package:eschool/utils/hiveBoxKeys.dart';
 import 'package:eschool/utils/notificationUtils/generalNotificationUtility.dart';
 import 'package:eschool/utils/uiUtils.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -74,7 +75,7 @@ Future<void> initializeApp() async {
 
   SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
 
-  // await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   // await Firebase.initializeApp();
 
   // Pass all uncaught "fatal" errors from the framework to Crashlytics
