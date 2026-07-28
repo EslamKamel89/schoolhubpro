@@ -62,7 +62,7 @@ dependencies:
   open_filex: ^4.7.0
   razorpay_flutter: ^1.4.0
   flutter_stripe: ^12.1.1
-  flutter_tex: 4.0.9
+  # flutter_tex: any
   wakelock_plus: ^1.4.0
   external_path: ^2.2.0
   flutter_animate: ^4.5.2

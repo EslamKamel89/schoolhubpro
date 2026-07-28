@@ -576,14 +576,6 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
-  flutter_tex:
-    dependency: "direct main"
-    description:
-      name: flutter_tex
-      sha256: "816074d8a49dd2301704aaf481f9b052b935b8790018a88b69a60d003d5e89e4"
-      url: "https://pub.dev"
-    source: hosted
-    version: "4.0.9"
   flutter_web_plugins:
     dependency: transitive
     description: flutter
@@ -773,14 +765,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.3.3"
-  markdown:
-    dependency: transitive
-    description:
-      name: markdown
-      sha256: ee85086ad7698b42522c6ad42fe195f1b9898e4d974a1af4576c1a3a176cada9
-      url: "https://pub.dev"
-    source: hosted
-    version: "7.3.1"
   matcher:
     dependency: transitive
     description:
@@ -1458,14 +1442,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.15.1"
-  webview_flutter_plus:
-    dependency: transitive
-    description:
-      name: webview_flutter_plus
-      sha256: "43628503cb687c3e02b34cf4c21c67a347b2e27563e006e0789676c8ed8ea65b"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.4.20"
   webview_flutter_wkwebview:
     dependency: transitive
     description:
